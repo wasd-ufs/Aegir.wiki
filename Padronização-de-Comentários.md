@@ -16,7 +16,7 @@ public class PlayerMovement : MonoBehaviour
 ```
 
 **Recomendações:**
-*   Use */// <summary>* para gerar documentação XML.
+*   Use /// <summary> para gerar documentação XML.
 *   Explique o propósito da classe em 1-2 frases.
 *   Descreva brevemente como a classe interage com outros componentes importantes.
 
