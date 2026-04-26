@@ -1,5 +1,3 @@
-# Padronização De Código
-
 *   Abaixo está a padronização que todos os desenvolvedores devem seguir para escrever um código limpo, padronizado e fácil de entender:
 *   **Observação:** Todos os nomes de variáveis e métodos devem estar em inglês, enquanto apenas os comentários devem estar em português.
 # Classes
